@@ -1,0 +1,2 @@
+# Interactive-Multi-Horizon-Portfolio-Risk-Decomposition-Engine
+A complete end to end R model to measure tail risk. The model runs on complete user defined inputs and is customizable. It computes tail risk in 3 FHS,VaR and ES. It provides a executive summary for easy decision making. The model uses parametric and non-parametric methods to make the data computation ready. The results are back tested &amp; summarised
