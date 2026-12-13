@@ -14,7 +14,7 @@ A complete end to end R model to measure tail risk. The model runs on complete u
 5.If the risk horizon is set as more than 1 day the model automatically switches to Recursive Path-Dependent Monte Carlo method
 
 
-A synthetic data of a well diversified imaginary stock portfolio has been taken (for privacy reason) to display the components of the model
+**A well diversified stock portfolio with imaginary invested and return amounts has been taken (for privacy reason) to display the components of the model**
 
 **PORTFOLIO RISK SUMMARY TABLE AND GRAPH**
 
